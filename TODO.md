@@ -1,3 +1,4 @@
 - fix loading acc settings with space, fix encoding, decoding
 - add pin for encrypting the mpwd and add a lockscreen with pin like on ios
 - import / export config
+- fix linux secondary clipboard still contains the cp pwd
